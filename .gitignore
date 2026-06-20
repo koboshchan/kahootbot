@@ -12,3 +12,5 @@ tsconfig.tsbuildinfo
 # OS
 .DS_Store
 Thumbs.db
+
+data

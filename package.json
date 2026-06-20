@@ -2,12 +2,14 @@
   "name": "kahootbot",
   "version": "1.0.0",
   "description": "Kahoot game client in TypeScript",
-  "main": "join.ts",
+  "main": "bot.ts",
   "scripts": {
-    "start": "ts-node join.ts"
+    "start": "ts-node bot.ts"
   },
   "dependencies": {
+    "dotenv": "^17.4.2",
     "https-proxy-agent": "^5.0.1",
+    "telegraf": "^4.16.3",
     "ws": "^8.18.0"
   },
   "devDependencies": {
